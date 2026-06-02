@@ -9,57 +9,90 @@
 </head>
 
 <body>
-     <div class=" text-white bg-[url('banner-bg.jpg')] rounded-8xl relative">
-        <nav class="bg-blue-600 text-white flex justify-between px-12 py-4 rounded-b-2xl ">
+     <div class=" text-white text-base bg-[url('banner-bg.jpg')] rounded-br-[120px] rounded-bl-[120px] relative">
+        <nav class="bg-blue-600 text-white flex justify-between px-12 py-4 rounded-b-4xl ">
             <img src="logo.png" />
-                <div class="flex justify-between gap-14 items-center">
-                    <a href="">HOME </a>
-                    <a href="">Our Shop</a>
-                    <a href="">Product Details</a>
-                    <a href="">Contact Us</a>
-                    <button class="bg-red-400 text-white rounded-lg px-2">Sign in</button>
+                <div class="flex justify-between gap-14 items-center right-32">
+                   <button class="text-white rounded-full px-3 py-2 hover:bg-blue-500">HOME</button>
+                    <button class="text-white rounded-full px-3 py-2 hover:bg-blue-500">Our Shop</button>
+                    <button class="text-white rounded-full px-3 py-2 hover:bg-blue-500">Product Details</button>
+                    <button class="text-white rounded-full px-3 py-2 hover:bg-blue-500">Contact Us</button>
+                    <button class=" text-white rounded-full px-4 py-2 bg-red-400 hover:bg-red-500">SIGN IN</button>
                 </div>
             </nav>
-        <div>
+        <div class="grid grid-cols-2 gap-7 mb-30 items-center">
+            <div>
             <p class=" text-2xl pl-13 mt-32">Welcome to lugx</p><br>
-            <h1 class="text-white text-5xl font-bold pl-13">Best Gaming site ever!</h1>
-            <p class="pl-13 mt-8 text-base"> LUGX is a free Bootstrap 5 HTML CSS website template for your gaming<br> 
+            <h1 class="text-white text-5xl font-bold pl-13">Best Gaming site <br>ever!</h1>
+            <img src="caption-dec.png" class="pl-39 ">
+
+            <p class="pl-13 mt-8 text-base">LUGX is a free Bootstrap 5 HTML CSS website template for your gaming<br> 
             websites. You can download and use this layout for commercial purposes.<br> 
             Please tell your friends about TemplateMo.</p>
 
-            <div class="relative">
-                <input type="text" placeholder="Type something" class="rounded-full px-4 py-2 mt-8 ml-13 w-96 bg-white text-gray-800 relative">
-                <div class="absolute bottom-9 left-0">
-                    <button class="bg-red-300 rounded-full p-3 w-30 left-80 absolute ">Search Now</button>
-                </div>
+             <div class="relative w-96 mb-30">
+                <input type="text" placeholder="Type something" class="rounded-full px-4 py-2 mt-30 ml-13 w-80 bg-white text-gray-800 relative">
+                    <button class="bg-red-400 rounded-full absolute top-0 mt-30 mr-2 right-0 text-white p-2 hover:bg-blue-500">Search Now</button>
             </div>
-            <div class="flex items-center  p-8 ">
-                <img src="banner-image.jpg" class="w-80 rounded-2xl " >
+        </div>
+
+            <div class=" relative flex justify-end ">
+                <img src="banner-image.jpg" class=" w-90 rounded-[30px] flex justify-items-center right-28 relative" >
+                <button class="absolute w-12 bg-blue-400 rounded-2xl top-6 right-36 text-2xl pr-15 pl-4 font-bold">$22</button>
+                <button class="absolute bg-red-500 text-white  left-40 -bottom-4 rounded-full w-20 h-20 font-bold">-40%</button>
             </div>
 
-            <div class="grid grid-cols-4 flex items-center gap-8 -mb-8 absolute -bottom-6 left-8 right-8">
-                <div class="rounded-lg p-4 bg-white ">
-                    <img src="featured-01.png" class="bg-blue-500 flex justify-self-center rounded-4xl p-2">
+            <div class="flex justify-evenly -mb-8 absolute -bottom-20 left-8 right-8">
+                <div class="rounded-4xl p-14 bg-white border-gray-200 shadow-xl/30">
+                    <img src="featured-01.png" class="bg-blue-500 hover:bg-red-400 flex justify-self-center rounded-4xl p-2">
                     <p class="text-black font-bold justify-self-center">FREE STORAGE</p>
                 </div>
 
-                <div class="rounded-lg p-4 bg-white">
-                    <img src="featured-02.png" class="bg-blue-500 flex justify-self-center rounded-4xl p-2">
+                <div class="rounded-4xl p-14 bg-white border-gray-200 shadow-xl/30">
+                    <img src="featured-02.png" class="bg-blue-500 hover:bg-red-400 flex justify-self-center rounded-4xl p-2">
                     <p class="text-black font-bold justify-self-center">USER MODE</p>
                 </div>
 
-                <div class="rounded-lg p-4 bg-white">
-                    <img src="featured-03.png" class="bg-blue-500 flex justify-self-center rounded-4xl p-2">
+                <div class="rounded-4xl p-14 bg-white border-gray-200 shadow-xl/30">
+                    <img src="featured-03.png" class="bg-blue-500 hover:bg-red-400 flex justify-self-center rounded-4xl p-2">
                     <p class="text-black font-bold justify-self-center">REPLY READY</p>
                 </div>
 
-                <div class="rounded-lg p-4 bg-white">
-                    <img src="featured-04.png" class="bg-blue-500 flex justify-self-center rounded-4xl p-2">
+                <div class="rounded-4xl p-14 bg-white border-gray-200 shadow-xl/30">
+                    <img src="featured-04.png" class="bg-blue-500 hover:bg-red-400 flex justify-self-center rounded-4xl p-2">
                     <p class="text-black font-bold justify-self-center">EASY LAYOUT</p>
                 </div>
             </div>
         </div>
     </div>  
+    </div>
+
+    <div class="pl-13 pr-32 mt-50">
+        <p class="text-red-500 text-2xl font-bold">TRENDING</p>
+        <div class="flex justify-between mt-6">
+            <h1 class="text-4xl  font-bold">Trending Games</h1>
+            <button class="bg-red-500 text-white rounded-full px-4 py-2 bg-red-40 hover:bg-blue-500 ">VIEW ALL</button>
+        </div>
+        <div class="flex justify-center items-center pl-13 right-32 mt-8 gap-4">
+            <div class="pb-2 bg-gray-200 rounded-3xl top-0 ">
+                <img src="trending-01.jpg" class="w-full rounded-4xl mt-0">
+                <p class="mt-4 mb-2 pl-4 text-sm">Action </p>
+                <div class="flex justify-between pl-4 pr-4 gap-4">
+                    <p class=" mb-3 text-black text-sm font-bold hover:bg-blue-500"> Assassin creed</p>
+                </div>
+                
+            </div>
+            
+            <div class="pb-2 bg-gray-200 rounded-3xl top-0">
+                <img src="trending-02.jpg" class="w-full rounded-4xl mt-0">
+            </div>
+            <div class="pb-2 bg-gray-200 rounded-3xl top-0">
+                <img src="trending-03.jpg" class="w-full rounded-4xl mt-0">
+            </div>
+            <div class="pb-2 bg-gray-200 rounded-3xl top-0">
+                <img src="trending-04.jpg" class="w-full rounded-4xl mt-0">
+            </div>
+        </div>
     </div>
 </body>
 
